@@ -1,16 +1,18 @@
+
+
 # 网络收集
 
 #### 上海电信 IPTV
 
 组播播放列表
 
-	GitHub: https://raw.githubusercontent.com/ihipop/Shanghai-IPTV/master/tel_mu.m3u8
-	CDN: https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tel_mu.m3u8
+	GitHub: https://raw.githubusercontent.com/ihipop/Shanghai-IPTV/master/tel_mu.m3u8
+	CDN: https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tel_mu.m3u8
 
 LOGO 目录
 	
-	GitHub: https://raw.githubusercontent.com/ihipop/Shanghai-IPTV/master/tv-logo/
-	CDN: https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/
+	GitHub: https://raw.githubusercontent.com/ihipop/Shanghai-IPTV/master/tv-logo/
+	CDN: https://cdn.jsdelivr.net/gh/ihipop/Shanghai-IPTV@master/tv-logo/
 
 #### 大葱 YanG-1989 -- https://yang-1989.eu.org/
 
@@ -20,7 +22,7 @@ Live：https://live.yang-1989.eu.org/Live.m3u
 
 MyTV：https://iptv.1989.click/myTV/playlist.m3u
 
-Sport：https://iptv.1989.click/sprt/playlist.m3u
+Sport：https://iptv.1989.click/sport/playlist.m3u
 
 影视Json：https://yang-1989.eu.org/Gather.json
 
